@@ -171,6 +171,7 @@ If you use this repository or the associated analysis, please cite the paper:
   author    = {Stanković, Ranka and Šošić, Milena},
   title     = {Lexicon-Based Exploration of Emotion Dynamics in TEI Novels: Case Study on SrpELTeC Corpus},
   booktitle = {Proceedings of the Second International Conference South Slavic Languages in the Digital Environment},
+  pages     = {189–213},
   year      = {2026},
   address   = {Belgrade},
   doi       = {10.18485/judig.2026.2.ch8}
